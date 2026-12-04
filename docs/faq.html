@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAQ — zerosum0x0 docs</title>
+  <meta name="description" content="Документация zerosum0x0 — low-level, reverse engineering, security research." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <div class="brand-main">zerosum0x0 / docs</div>
+          <div class="brand-sub">low-level &amp; security research</div>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="index.html">docs</a>
+        <a href="https://projectaci.github.io/" target="_blank" rel="noopener">site</a>
+        <a href="https://github.com/projectACI" target="_blank" rel="noopener">github</a>
+        <a href="https://github.com/projectACI/projectACI-docs/discussions" target="_blank" rel="noopener">discussions</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-label">содержание</div>
+      <input class="search" type="search" placeholder="поиск по документации…" aria-label="Поиск" />
+      <ul class="nav"><li><a href="./index.html">Введение</a></li><li><a href="./getting-started.html">Начало работы</a></li><li><a href="./about-me.html">Обо мне</a></li><li><a href="./projects/index.html">Проекты</a></li><ul><li><a href="./projects/profile.html">Профиль GitHub</a></li><li><a href="./projects/documentation.html">Эта документация</a></li></ul><li><a href="./guides/index.html">Гайды</a></li><ul><li><a href="./guides/customize-banner.html">Как поменять баннер</a></li><li><a href="./guides/badges.html">Как добавить бейдж</a></li><li><a href="./guides/stats.html">Как обновить статистику</a></li></ul><li><a href="./community.html">Сообщество</a></li><li><a href="./faq.html" class="active">FAQ</a></li></ul>
+      <div class="search-empty" id="search-empty">ничего не найдено</div>
+    </aside>
+
+    <main class="content">
+      <div class="content-inner">
+        <h1 id="faq">FAQ</h1>
+<h2 id="почему-на-странице-профиля-нет-фоновой-картинки">Почему на странице профиля нет фоновой картинки?</h2>
+<p>GitHub не разрешает CSS в профильном README. Вместо этого используется широкий SVG-баннер в начале файла — визуальный эффект тот же, а технически это обычная картинка.</p>
+<h2 id="почему-я-не-вижу-свои-приватные-репозитории-в-статистике">Почему я не вижу свои приватные репозитории в статистике?</h2>
+<p>Нужны две вещи: флаг <code>count_private=true</code> в URL и токен с доступом к приватным репозиториям на стороне сервиса. Без токена приватные данные не показываются.</p>
+<h2 id="можно-ли-поставить-анимированный-фон">Можно ли поставить анимированный фон?</h2>
+<p>Ограниченно. GitHub пропускает GIF-картинки, но не выполняет JavaScript и стили. Анимация внутри SVG также не запускается, когда файл подключён через <code>&lt;img&gt;</code>. Максимум — анимированный GIF-баннер.</p>
+<h2 id="зачем-отдельный-репозиторий-под-документацию">Зачем отдельный репозиторий под документацию?</h2>
+<p>Так проще: профиль остаётся коротким, а книга живёт своей жизнью — её можно подключить к gitbook.com, не трогая README профиля.</p>
+<h2 id="как-поменять-логин-во-всех-файлах">Как поменять логин во всех файлах?</h2>
+<p>Замени <code>projectACI</code> на свой логин во всех файлах папок <code>profile</code> и <code>gitbook</code>. Сделать это можно одной командой (пример для PowerShell):</p>
+<pre><code class="language-powershell">Get-ChildItem -Recurse -File |
+  Where-Object { $_.Extension -in '.md','.json','.svg','.yaml' } |
+  ForEach-Object {
+    $text = Get-Content $_.FullName -Raw -Encoding UTF8
+    if ($text -match 'projectACI') {
+      $text.Replace('projectACI','твой_логин') |
+        Set-Content $_.FullName -NoNewline -Encoding UTF8
+    }
+  }</code></pre>
+<h2 id="где-искать-ошибки-оформления">Где искать ошибки оформления?</h2>
+<p>В <a href="https://github.com/projectACI/projectACI-docs/discussions">GitHub Discussions</a> — там же, где и все остальные вопросы.</p>
+        <div class="pager"><a href="./community.html"><span>← предыдущая</span>Сообщество</a><span></span></div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="page-footer">
+    <span>© 2026 <span>zerosum0x0</span></span>
+    <span>from abstractions to bytes. · documentation</span>
+  </footer>
+
+  <script>window.BOOK_PREFIX = "";</script>
+  <script src="search.js"></script>
+</body>
+</html>
