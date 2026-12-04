@@ -17,7 +17,7 @@
 
 ## Как это работает
 
-1. Репозиторий `projectACI/projectACI` — profiles README: то, что видно на странице профиля.
+1. Репозиторий `projectACI/projectACI` — профильный README: то, что видно на странице профиля.
 2. Репозиторий `projectACI/projectACI-docs` — эта книга в формате GitBook.
 3. Внешние сервисы (shields.io, github-readme-stats, skillicons) генерируют бейджи и графики по URL — никаких сборок и деплоев не нужно.
 
