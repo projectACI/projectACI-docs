@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Эта документация — zerosum0x0 docs</title>
+  <meta name="description" content="Документация zerosum0x0 — low-level, reverse engineering, security research." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <div class="brand-main">zerosum0x0 / docs</div>
+          <div class="brand-sub">low-level &amp; security research</div>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="../index.html">docs</a>
+        <a href="https://projectaci.github.io/" target="_blank" rel="noopener">site</a>
+        <a href="https://github.com/projectACI" target="_blank" rel="noopener">github</a>
+        <a href="https://github.com/projectACI/projectACI-docs/discussions" target="_blank" rel="noopener">discussions</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-label">содержание</div>
+      <input class="search" type="search" placeholder="поиск по документации…" aria-label="Поиск" />
+      <ul class="nav"><li><a href="../index.html">Введение</a></li><li><a href="../getting-started.html">Начало работы</a></li><li><a href="../about-me.html">Обо мне</a></li><li><a href="./index.html">Проекты</a></li><ul><li><a href="./profile.html">Профиль GitHub</a></li><li><a href="./documentation.html" class="active">Эта документация</a></li></ul><li><a href="../guides/index.html">Гайды</a></li><ul><li><a href="../guides/customize-banner.html">Как поменять баннер</a></li><li><a href="../guides/badges.html">Как добавить бейдж</a></li><li><a href="../guides/stats.html">Как обновить статистику</a></li></ul><li><a href="../community.html">Сообщество</a></li><li><a href="../faq.html">FAQ</a></li></ul>
+      <div class="search-empty" id="search-empty">ничего не найдено</div>
+    </aside>
+
+    <main class="content">
+      <div class="content-inner">
+        <h1 id="эта-документация">Эта документация</h1>
+<p>Книга лежит в репозитории <code>projectACI/projectACI-docs</code> и собрана по классической структуре GitBook. Опубликованная версия: &lt;https://projectaci.github.io/projectACI-docs/&gt; (GitHub Pages из папки <code>/docs</code>).</p>
+<h2 id="файлы">Файлы</h2>
+<table><thead><tr><th>Файл</th><th>Назначение</th></tr></thead><tbody><tr><td><code>README.md</code></td><td>титульная страница</td></tr><tr><td><code>SUMMARY.md</code></td><td>оглавление; по нему GitBook строит навигацию</td></tr><tr><td><code>book.json</code></td><td>конфигурация классического GitBook CLI</td></tr><tr><td><code>.gitbook.yaml</code></td><td>конфигурация для gitbook.com</td></tr><tr><td><code>getting-started.md</code></td><td>первый запуск</td></tr><tr><td><code>about-me.md</code></td><td>об авторе</td></tr><tr><td><code>projects/</code></td><td>описания репозиториев</td></tr><tr><td><code>guides/</code></td><td>пошаговые инструкции</td></tr><tr><td><code>community.md</code></td><td>где общаться</td></tr><tr><td><code>faq.md</code></td><td>ответы на частые вопросы</td></tr></tbody></table>
+<h2 id="как-добавить-страницу">Как добавить страницу</h2>
+<ol><li>Создай файл, например <code>guides/my-new-guide.md</code>.</li><li>Добавь строку в <code>SUMMARY.md</code> в нужный раздел.</li><li>Закоммить изменения — книга обновится сама.</li></ol>
+<h2 id="как-подключить-к-gitbook-com">Как подключить к gitbook.com</h2>
+<ol><li>Зайди на gitbook.com и выбери «Import from GitHub».</li><li>Укажи репозиторий <code>projectACI/projectACI-docs</code>.</li><li>Убедись, что <code>.gitbook.yaml</code> указывает на <code>README.md</code> и <code>SUMMARY.md</code>.</li><li>Получи публичный адрес вида <code>https://projectACI.gitbook.io/...</code> и вставь его в README профиля вместо ссылки на репозиторий.</li></ol>
+        <div class="pager"><a href="./profile.html"><span>← предыдущая</span>Профиль GitHub</a><a class="next" href="../guides/index.html"><span>следующая →</span>Гайды</a></div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="page-footer">
+    <span>© 2026 <span>zerosum0x0</span></span>
+    <span>from abstractions to bytes. · documentation</span>
+  </footer>
+
+  <script>window.BOOK_PREFIX = "../";</script>
+  <script src="../search.js"></script>
+</body>
+</html>
