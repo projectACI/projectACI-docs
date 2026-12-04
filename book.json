@@ -1,0 +1,12 @@
+{
+  "title": "Документация projectACI",
+  "description": "База знаний о GitHub-профиле, проектах и гайдах",
+  "author": "projectACI",
+  "language": "ru",
+  "root": ".",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": []
+}
