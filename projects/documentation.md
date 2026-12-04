@@ -1,6 +1,6 @@
 # Эта документация
 
-Книга лежит в репозитории `projectACI/projectACI-docs` и собрана по классической структуре GitBook.
+Книга лежит в репозитории `projectACI/projectACI-docs` и собрана по классической структуре GitBook. Опубликованная версия: <https://projectaci.github.io/projectACI-docs/> (GitHub Pages из папки `/docs`).
 
 ## Файлы
 
