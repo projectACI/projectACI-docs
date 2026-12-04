@@ -1,23 +1,33 @@
 # Обо мне
 
-Коротко: пишу код, автоматизирую рутину и веду эту документацию.
+> **zerosum0x0** — low-level & security research
 
-## Чем занимаюсь
+Я работаю там, где важны глубина, точность и понимание систем на уровне байтов. Меня интересуют архитектуры, которые другие считают слишком сложными, и задачи, которые требуют инженерного мышления, а не шаблонных решений.
 
-- **Разработка** — Python, TypeScript, Go; веб и утилиты для локальных задач.
-- **Автоматизация** — скрипты и маленькие сервисы, которые экономят время.
-- **Документирование** — считаю, что хороший README и понятная база знаний экономят больше времени, чем красивый интерфейс без объяснений.
+Пишу код на **C**, **C++**, **Rust**, **Python** и **Go** — в зависимости от задачи.
 
-## Принципы
+## Ключевые направления
 
-1. Сначала работает, потом красиво.
-2. Всё, что повторяется чаще двух раз, нужно автоматизировать.
-3. Документация — часть продукта, а не «потом допишем».
+- **Reverse Engineering (x86/x64, ARM)** — анализ бинарей и поведения
+- **Low-Level Development (C, C++, Rust)** — работа с памятью и системными вызовами
+- **Windows / Linux Internals** — процессы, драйверы, IPC
+- **Static & Dynamic Analysis** — исследования и аудит безопасности
+- **Memory Forensics** — анализ состояния систем на низком уровне
+- **Driver Development** — взаимодействие с ядром
+- **Network Protocol Analysis** — поиск аномалий
+- **Automation & Tooling (Python, Go)** — собственные инструменты
+- **Build Systems & CI/CD** — устойчивые цепочки сборки
+- **Threat Modeling & Attack Surface Mapping**
 
-## Контакты
+## Контакт и присутствие
 
-- GitHub: [@projectACI](https://github.com/projectACI)
-- Email: `hello@example.com` (замени на свой)
-- Telegram: `@YOUR_USERNAME` (замени на свой)
+Я открыт к диалогу там, где есть смысл говорить о системах, архитектуре и сложных задачах.
+
+| | |
+| :--- | :--- |
+| `email` | [projectACI@proton.me](mailto:projectACI@proton.me) |
+| `github` | [github.com/projectACI](https://github.com/projectACI) |
+| `telegram` | [@projectACI](https://t.me/projectACI) |
+| `pgp key` | [публичный ключ](https://github.com/projectACI/blob/main/assets/pgp.asc) |
 
 Лучший способ задать вопрос — [GitHub Discussions](https://github.com/projectACI/projectACI-docs/discussions): ответ будет полезен и другим.
