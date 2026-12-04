@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Начало работы — zerosum0x0 docs</title>
+  <meta name="description" content="Документация zerosum0x0 — low-level, reverse engineering, security research." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <div class="brand-main">zerosum0x0 / docs</div>
+          <div class="brand-sub">low-level &amp; security research</div>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="index.html">docs</a>
+        <a href="https://projectaci.github.io/" target="_blank" rel="noopener">site</a>
+        <a href="https://github.com/projectACI" target="_blank" rel="noopener">github</a>
+        <a href="https://github.com/projectACI/projectACI-docs/discussions" target="_blank" rel="noopener">discussions</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-label">содержание</div>
+      <input class="search" type="search" placeholder="поиск по документации…" aria-label="Поиск" />
+      <ul class="nav"><li><a href="./index.html">Введение</a></li><li><a href="./getting-started.html" class="active">Начало работы</a></li><li><a href="./about-me.html">Обо мне</a></li><li><a href="./projects/index.html">Проекты</a></li><ul><li><a href="./projects/profile.html">Профиль GitHub</a></li><li><a href="./projects/documentation.html">Эта документация</a></li></ul><li><a href="./guides/index.html">Гайды</a></li><ul><li><a href="./guides/customize-banner.html">Как поменять баннер</a></li><li><a href="./guides/badges.html">Как добавить бейдж</a></li><li><a href="./guides/stats.html">Как обновить статистику</a></li></ul><li><a href="./community.html">Сообщество</a></li><li><a href="./faq.html">FAQ</a></li></ul>
+      <div class="search-empty" id="search-empty">ничего не найдено</div>
+    </aside>
+
+    <main class="content">
+      <div class="content-inner">
+        <h1 id="начало-работы">Начало работы</h1>
+<h2 id="что-нужно">Что нужно</h2>
+<ul><li>аккаунт GitHub;</li><li>репозиторий с именем, совпадающим с логином (<code>projectACI/projectACI</code>) — именно он превращается в профиль;</li><li>репозиторий документации <code>projectACI/projectACI-docs</code>;</li><li>необязательно: GitBook CLI, если хочешь собрать книгу локально.</li></ul>
+<h2 id="первый-запуск">Первый запуск</h2>
+<ol><li>Склонируй репозиторий профиля:</li></ol>
+<p>   ``<code>bash&lt;br&gt;   git clone https://github.com/projectACI/projectACI.git&lt;br&gt;   cd projectACI&lt;br&gt;   </code>``</p>
+<ol><li>Открой <code>README.md</code> и замени <code>projectACI</code> на свой логин. Также замени контакты (<code>mailto:</code>, Telegram) и названия проектов в таблице.</li></ol>
+<ol><li>Закоммить и запушить:</li></ol>
+<p>   ``<code>bash&lt;br&gt;   git add .&lt;br&gt;   git commit -m &quot;Настроил профиль&quot;&lt;br&gt;   git push&lt;br&gt;   </code>``</p>
+<ol><li>Обнови страницу профиля — GitHub подхватит README автоматически.</li></ol>
+<h2 id="локальная-сборка-gitbook-необязательно">Локальная сборка GitBook (необязательно)</h2>
+<p>Старый CLI:</p>
+<pre><code class="language-bash">npm install -g gitbook-cli
+gitbook install
+gitbook serve</code></pre>
+<p>Современный вариант — подключить репозиторий к gitbook.com через <code>.gitbook.yaml</code>; сборка и хостинг выполняются на стороне сервиса.</p>
+<h2 id="куда-идти-дальше">Куда идти дальше</h2>
+<ul><li><a href="./guides/customize-banner.html">Как поменять баннер</a></li><li><a href="./guides/badges.html">Как добавить бейдж</a></li><li><a href="./guides/stats.html">Как обновить статистику</a></li></ul>
+        <div class="pager"><a href="./index.html"><span>← предыдущая</span>Введение</a><a class="next" href="./about-me.html"><span>следующая →</span>Обо мне</a></div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="page-footer">
+    <span>© 2026 <span>zerosum0x0</span></span>
+    <span>from abstractions to bytes. · documentation</span>
+  </footer>
+
+  <script>window.BOOK_PREFIX = "";</script>
+  <script src="search.js"></script>
+</body>
+</html>
