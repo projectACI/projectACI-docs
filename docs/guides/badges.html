@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Как добавить бейдж — zerosum0x0 docs</title>
+  <meta name="description" content="Документация zerosum0x0 — low-level, reverse engineering, security research." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <div class="brand-main">zerosum0x0 / docs</div>
+          <div class="brand-sub">low-level &amp; security research</div>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="../index.html">docs</a>
+        <a href="https://projectaci.github.io/" target="_blank" rel="noopener">site</a>
+        <a href="https://github.com/projectACI" target="_blank" rel="noopener">github</a>
+        <a href="https://github.com/projectACI/projectACI-docs/discussions" target="_blank" rel="noopener">discussions</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-label">содержание</div>
+      <input class="search" type="search" placeholder="поиск по документации…" aria-label="Поиск" />
+      <ul class="nav"><li><a href="../index.html">Введение</a></li><li><a href="../getting-started.html">Начало работы</a></li><li><a href="../about-me.html">Обо мне</a></li><li><a href="../projects/index.html">Проекты</a></li><ul><li><a href="../projects/profile.html">Профиль GitHub</a></li><li><a href="../projects/documentation.html">Эта документация</a></li></ul><li><a href="./index.html">Гайды</a></li><ul><li><a href="./customize-banner.html">Как поменять баннер</a></li><li><a href="./badges.html" class="active">Как добавить бейдж</a></li><li><a href="./stats.html">Как обновить статистику</a></li></ul><li><a href="../community.html">Сообщество</a></li><li><a href="../faq.html">FAQ</a></li></ul>
+      <div class="search-empty" id="search-empty">ничего не найдено</div>
+    </aside>
+
+    <main class="content">
+      <div class="content-inner">
+        <h1 id="как-добавить-бейдж">Как добавить бейдж</h1>
+<p>Все бейджи в README — это картинки по URL. Ничего ставить и собирать не нужно.</p>
+<h2 id="shields-io">shields.io</h2>
+<p>Универсальный шаблон:</p>
+<pre><code class="language-markdown">![Подпись](https://img.shields.io/badge/Подпись-цвет?style=for-the-badge&amp;logo=github&amp;logoColor=white)</code></pre>
+<p>Пример счётчика звёзд:</p>
+<pre><code class="language-markdown">[![Stars](https://img.shields.io/github/stars/projectACI/projectACI?style=for-the-badge&amp;logo=github)](https://github.com/projectACI/projectACI/stargazers)</code></pre>
+<h2 id="skillicons">Skillicons</h2>
+<p>Строка иконок технологий:</p>
+<pre><code class="language-markdown">&lt;img src=&quot;https://skillicons.dev/icons?i=python,typescript,go,docker&amp;theme=dark&quot; alt=&quot;Стек&quot;&gt;</code></pre>
+<p>Список доступных ключей — на сайте skillicons.dev. Параметр <code>perline</code> задаёт число иконок в строке.</p>
+<h2 id="правила-хорошего-бейджа">Правила хорошего бейджа</h2>
+<ul><li>не больше 8–10 бейджей в первой строке — иначе страница превращается в витрину;</li><li>одинаковый стиль (<code>for-the-badge</code> или <code>flat-square</code>) во всех бейджах;</li><li>каждая цифра должна обновляться сама — в этом смысл динамических бейджей.</li></ul>
+<h2 id="проверка">Проверка</h2>
+<p>Открой README в предпросмотре и убедись, что ссылка ведёт туда, куда обещает подпись.</p>
+        <div class="pager"><a href="./customize-banner.html"><span>← предыдущая</span>Как поменять баннер</a><a class="next" href="./stats.html"><span>следующая →</span>Как обновить статистику</a></div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="page-footer">
+    <span>© 2026 <span>zerosum0x0</span></span>
+    <span>from abstractions to bytes. · documentation</span>
+  </footer>
+
+  <script>window.BOOK_PREFIX = "../";</script>
+  <script src="../search.js"></script>
+</body>
+</html>
